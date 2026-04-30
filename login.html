@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="title-bar">Login</div>
+
+        <p class="helper-text">Enter fields and click Login</p>
+        <p class="required">* required field.</p>
+
+        <form id="loginForm">
+            <div class="form-table">
+                <div class="form-row">
+                    <label for="username">Username:</label>
+                    <input type="text" id="username" required>
+                </div>
+
+                <div class="form-row">
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" required>
+                </div>
+
+                <div class="button-row">
+                    <button type="submit">Login</button>
+                </div>
+            </div>
+        </form>
+
+        <p class="helper-text">
+            <a href="adduser.html">Click to add new user</a>
+        </p>
+
+        <p id="message" class="message"></p>
+    </div>
+
+    <script src="js/config.js"></script>
+    <script src="js/login.js"></script>
+</body>
+</html>

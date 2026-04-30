@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List Update</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>To-Do List Update</h1>
+
+        <p id="currentUser"></p>
+
+        <form id="updateListForm">
+            <div class="row">
+                <label for="listName">Name:</label>
+                <input type="text" id="listName" required>
+            </div>
+
+            <div class="row">
+                <button type="submit">Update</button>
+                <button type="button" onclick="deleteCurrentList()">Delete</button>
+                <button type="button" onclick="goToLists()">Lists</button>
+            </div>
+        </form>
+
+        <h3>List Items</h3>
+
+        <table border="1" width="100%">
+            <thead>
+                <tr>
+                    <th style="width:10%;">Complete</th>
+                    <th style="width:22%;">Name</th>
+                    <th style="width:28%;">Description</th>
+                    <th style="width:22%;">State</th>
+                    <th style="width:18%;">Action</th>
+                </tr>
+            </thead>
+            <tbody id="itemsBody"></tbody>
+        </table>
+
+        <p id="message" class="message"></p>
+    </div>
+
+    <script src="js/config.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/updatelist.js"></script>
+</body>
+</html>

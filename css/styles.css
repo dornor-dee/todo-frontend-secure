@@ -1,0 +1,167 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #d9d9d9;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 720px;
+    margin: 25px auto;
+    background-color: #d9d9d9;
+    padding: 0 15px 25px 15px;
+}
+
+.title-bar {
+    background-color: #5a5a5a;
+    color: white;
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 8px 0;
+    margin-bottom: 15px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.required {
+    color: red;
+    text-align: center;
+    font-weight: bold;
+    margin: 5px 0;
+}
+
+.helper-text {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.top-user {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.row {
+    margin-bottom: 10px;
+}
+
+.center-row {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.form-table {
+    width: 280px;
+    margin: 0 auto;
+}
+
+.form-row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.form-row label {
+    width: 100px;
+    font-size: 16px;
+}
+
+.form-row input {
+    width: 170px;
+}
+
+input[type="text"],
+input[type="password"] {
+    padding: 4px;
+    border: 1px solid #ccc;
+    background-color: white;
+}
+
+button {
+    padding: 8px 14px;
+    border: none;
+    background-color: #9c9c9c;
+    color: black;
+    cursor: pointer;
+    margin-right: 6px;
+}
+
+button:hover {
+    background-color: #8a8a8a;
+}
+
+.button-row {
+    text-align: left;
+    margin-top: 8px;
+    margin-left: 100px;
+}
+
+.small-btn {
+    padding: 4px 8px;
+    font-size: 11px;
+    margin-right: 2px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    background-color: #d9d9d9;
+    margin-top: 10px;
+}
+
+th {
+    background-color: black;
+    color: white;
+    padding: 6px;
+    text-align: left;
+    border: 1px solid #666;
+}
+
+td {
+    border: 1px solid #666;
+    padding: 6px;
+    vertical-align: middle;
+}
+
+td input[type="text"] {
+    width: 95%;
+    box-sizing: border-box;
+    padding: 3px;
+}
+
+td input[type="checkbox"] {
+    transform: scale(0.9);
+}
+
+.message {
+    color: red;
+    margin-top: 12px;
+    text-align: center;
+}
+
+.small-table {
+    width: 320px;
+    margin: 15px auto;
+    border-collapse: collapse;
+}
+
+.small-table th {
+    background-color: black;
+    color: white;
+    padding: 6px;
+    border: 1px solid #666;
+}
+
+.small-table td {
+    border: 1px solid #666;
+    padding: 6px;
+}
+
+.small-table a {
+    color: purple;
+    text-decoration: underline;
+}

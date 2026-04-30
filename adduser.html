@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Add</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="title-bar">User Add</div>
+
+        <p class="helper-text">Enter fields and click Save</p>
+        <p class="required">* required field.</p>
+
+        <form id="addUserForm">
+            <div class="form-table">
+                <div class="form-row">
+                    <label for="firstName">First Name:</label>
+                    <input type="text" id="firstName" required>
+                </div>
+
+                <div class="form-row">
+                    <label for="lastName">Last Name:</label>
+                    <input type="text" id="lastName" required>
+                </div>
+
+                <div class="form-row">
+                    <label for="username">Username:</label>
+                    <input type="text" id="username" required>
+                </div>
+
+                <div class="form-row">
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" required>
+                </div>
+
+                <div class="button-row">
+                    <button type="submit">Save</button>
+                    <button type="button" onclick="goToLogin()">Cancel</button>
+                </div>
+            </div>
+        </form>
+
+        <p id="message" class="message"></p>
+    </div>
+
+    <script src="js/config.js"></script>
+    <script src="js/adduser.js"></script>
+</body>
+</html>
